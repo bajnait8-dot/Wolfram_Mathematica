@@ -1,1 +1,1 @@
-# Wolfram_Mathematica
+MATEMATIKA MI MOST MÁR TISZTA
